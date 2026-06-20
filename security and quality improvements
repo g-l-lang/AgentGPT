@@ -1,0 +1,6 @@
+- URL validation to prevent XSS attacks
+- Centralized social links configuration
+- Type safety enhancements in useAuth
+- Global Error Boundary for graceful error handling
+- React.memo optimization for Landing component
+- Code quality improvements
